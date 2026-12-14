@@ -32,7 +32,7 @@ smiley.html
     <body>
     
     <h1 align="center"> CANVAS SMILEY </h1>
-    <h3> Meganath.G  {(26019301)} </h3>
+    <h3> Durgesh D {(26019377)} </h3>
     <canvas id="graph" width="600" height="620"></canvas>
     
     <script>
